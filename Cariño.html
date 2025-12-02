@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>My WebSite</title>
+     <style>
+         /* Modern CSS Styling */
+         body {
+             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+             line-height: 1.8;
+             margin: 0;
+             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+             min-height: 100vh;
+         }
+         header {
+             text-align: center;
+             padding: 4rem 2rem;
+             background: linear-gradient(45deg, #2c3e50, #3498db);
+             color: white;
+             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+             position: relative;
+             overflow: hidden;
+         }
+         header::after {
+             content: '';
+             position: absolute;
+             bottom: -50px;
+             left: -10%;
+             width: 120%;
+             height: 100px;
+             background: white;
+             transform: rotate(3deg);
+         }
+         main {
+             max-width: 800px;
+             margin: -50px auto 40px;
+             padding: 2.5rem;
+             background: white;
+             border-radius: 15px;
+             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+             position: relative;
+             z-index: 1;
+         }
+         h1 {
+             font-size: 2.8rem;
+             margin: 0;
+             letter-spacing: 2px;
+             transform: translateY(0);
+             transition: transform 0.3s ease;
+         }
+         h1:hover {
+             transform: translateY(-3px);
+         }
+         h2 {
+             color: #2c3e50;
+             border-left: 4px solid #3498db;
+             padding-left: 1rem;
+             margin: 2rem 0 1.5rem;
+         }
+         ul {
+             list-style: none;
+             padding: 0;
+         }
+         li {
+             background: #f8f9fa;
+             margin: 0.8rem 0;
+             padding: 1rem;
+             border-radius: 8px;
+             transition: all 0.3s ease;
+         }
+         li:hover {
+             transform: translateX(10px);
+             box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
+         }
+         .highlight {
+             background: linear-gradient(45deg, #3498db, #2c3e50);
+             color: white;
+             padding: 1rem 2rem;
+             border-radius: 8px;
+             text-align: center;
+             margin: 2rem 0;
+         }
+         @media (max-width: 768px) {
+             main {
+                 margin: -30px 20px 40px;
+                 padding: 1.5rem;
+             }
+             
+             h1 {
+                 font-size: 2rem;
+             }
+         }
+         img {
+            border-radius: 160px;
+         }
+     </style>
+ </head>
+ <body>
+     <header>
+         <h1>My profile</h1>
+     </header>
+     <main>
+        <img src="carl.jpg" height="200" width="200">
+         <h2>My information</h2>
+         <p>This is all about me</p>
+        <ul>
+            <li>Age: 22</li>
+            <li>profession: Aspiring Web Developer</li>
+            <li>adress: Batasan hills</li>
+
+        </ul>
+         
+         <h2>My personalities</h2>
+         <ul>
+             <li>Sense of humor</li>
+             <li>friendly</li>
+             <li>Kind</li>
+             <li>Responsible</li>
+         </ul>
+         <div class="highlight">
+            Just be your self and do what you want 
+         </div>
+     </main>
+
+ </body>
+ </html>
